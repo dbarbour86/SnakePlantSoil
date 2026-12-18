@@ -12,6 +12,8 @@
     "winter-watering-guide"
   ],
   "episodes": [
+    "repotting-rescue-when-and-how-to-repot-your-snake-plant",
+    "snake-plant-pests",
     "store-bought-soil-that-wont-kill-your-plant",
     "take-the-quiz-with-us",
     "terracotta-vs-ceramic-vs-plastic",
@@ -30,6 +32,14 @@
     "winter-watering-guide": {
       "title": "Winter Snake Plant Watering Guide: Soil Moisture & Seasonal Care",
       "description": "Learn how to water snake plants during winter using soil moisture, light, pot type, and indoor conditions instead of a fixed calendar."
+    },
+    "radio/repotting-rescue-when-and-how-to-repot-your-snake-plant": {
+      "title": "Repotting Rescue: When and How to Repot Your Snake Plant | Snake Plant Radio",
+      "description": "Is your snake plant cracking its pot, drying out in days, or rotting in soggy soil? Maya and Jordan cover repotting rescue in both senses: the five signs a healthy plant has outgrown its pot, the step-by-step routine repot, and the rescue r"
+    },
+    "radio/snake-plant-pests": {
+      "title": "Snake Plant Pests: Mealybugs, Mites, and Fungus Gnats | Snake Plant Radio",
+      "description": "Bugs on your snake plant? Maya and Jordan cover the three usual suspects — mealybugs, spider mites, and fungus gnats — how to tell them apart, what to do first (isolate and inspect), and the treatment for each: the alcohol swab for mealybug"
     },
     "radio/store-bought-soil-that-wont-kill-your-plant": {
       "title": "Store-Bought Soil That Won't Kill Your Plant | Snake Plant Radio",
